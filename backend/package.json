@@ -1,0 +1,13 @@
+{
+  "name": "movilidad-urbana-mongo-backend",
+  "version": "1.0.0",
+  "description": "Backend Node.js y Express para MongoDB (movilidad_urbana / alertas_movilidad)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongodb": "^6.5.0"
+  }
+}

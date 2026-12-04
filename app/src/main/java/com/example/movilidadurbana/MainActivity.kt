@@ -1,5 +1,6 @@
 package com.example.movilidadurbana
 
+import android.content.Intent
 import android.os.Bundle
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
@@ -10,6 +11,7 @@ import com.example.movilidadurbana.data.network.RetrofitClient
 import com.example.movilidadurbana.databinding.ActivityMainBinding
 import com.example.movilidadurbana.data.util.LocationHelper
 import com.example.movilidadurbana.data.util.NetworkUtils
+import com.example.movilidadurbana.ui.alertas.AlertasActivity
 import kotlinx.coroutines.launch
 
 class MainActivity : AppCompatActivity() {
@@ -58,6 +60,12 @@ class MainActivity : AppCompatActivity() {
 
         binding.btnCanjearDescuento.setOnClickListener { procesarCanjeIncentivo(idIncentivo = 1) }
         binding.btnCanjearPase.setOnClickListener { procesarCanjeIncentivo(idIncentivo = 2) }
+        binding.btnAlertasMovilidad.setOnClickListener {
+            val intent = Intent(this, AlertasActivity::class.java).apply {
+                putExtra("EXTRA_ID_USUARIO", idUsuarioSesion)
+            }
+            startActivity(intent)
+        }
     }
 
     private fun obtenerPuntosServidor() {

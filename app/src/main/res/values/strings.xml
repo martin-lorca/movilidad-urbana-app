@@ -22,4 +22,5 @@
     <string name="title_redeem_rewards">Canjear Recompensas</string>
     <string name="btn_redeem_discount">Descuento 20% Red Transporte (100 Pts)</string>
     <string name="btn_redeem_pass">Pase Mensual Bicicleta Pública (300 Pts)</string>
+    <string name="btn_alertas_movilidad">ALERTAS DE MOVILIDAD (MONGODB)</string>
 </resources>

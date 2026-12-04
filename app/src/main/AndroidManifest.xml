@@ -47,6 +47,14 @@
             android:theme="@style/Theme.MovilidadUrbana"
             android:windowSoftInputMode="adjustResize" />
 
+        <!-- 4. Pantalla de Alertas de Movilidad (MongoDB) -->
+        <activity
+            android:name=".ui.alertas.AlertasActivity"
+            android:exported="false"
+            android:label="Alertas de Movilidad"
+            android:theme="@style/Theme.MovilidadUrbana"
+            android:windowSoftInputMode="adjustResize" />
+
     </application>
 
 </manifest>
